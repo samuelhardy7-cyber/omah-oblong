@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Omah Oblong Exhibition",
+  "description": "An interactive cultural exhibition showcasing Omah Oblong Yogyakarta\u0027s batik-inspired T-shirt heritage, craft history, design studio, and traditional screen-printing simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
